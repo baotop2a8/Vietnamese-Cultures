@@ -1,9 +1,59 @@
-# Vietnamese Cultures
+# 🇻🇳 Vietnamese Cultures (Văn Hóa Việt Nam)
 
-## Setup
+[![Modrinth Downloads](https://shields.io)](https://modrinth.com)
+[![Modrinth Game Versions](https://shields.io)](https://modrinth.com)
+[![License: MIT](https://shields.io)](LICENSE)
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+**Vietnamese Cultures** is a Minecraft Fabric mod that brings traditional Vietnamese cuisine, agriculture, attire, and cultural items into your Minecraft world.
 
-## License
+**Vietnamese Cultures** là bản mod Minecraft (Fabric) mang ẩm thực truyền thống, nông nghiệp, trang phục và các vật phẩm mang đậm bản sắc Việt Nam vào thế giới Minecraft.
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+---
+
+## ✨ Features / Tính năng nổi bật
+
+### 🍜 Traditional Foods & Drinks / Ẩm thực & Đồ uống
+* **Phở:** Phở Bò (Beef Pho), Phở Gà (Chicken Pho), Phở Heo (Pork Pho).
+* **Bún:** Bún Bò, Bún Gà, Bún Thịt Heo.
+* **Bánh Mì:** Bánh Mì truyền thống, Bánh Mì Thịt Bò, Bánh Mì Thịt Gà, Bánh Mì Thịt Heo.
+* **Cơm:** Cơm Thịt Bò, Cơm Thịt Gà, Cơm Thịt Heo.
+* **Cà Phê Việt Nam (Vietnamese Coffee):** Cà Phê Đen (Nóng/Đá), Cà Phê Sữa (Nóng/Đá).
+
+### 👘 Traditional Attire & Weapons / Trang phục & Vật phẩm đặc trưng
+* **Áo Dài:** 16 màu sắc truyền thống và hiện đại (Trắng, Đỏ, Vàng, Xanh nước biển, Tím, Hồng, Đen...).
+* **Nón Lá:** Chiếc nón lá truyền thống của Việt Nam.
+* **Dép Tổ Ong:** Không chỉ để mang mà còn có thể **ném** như một vũ khí tầm xa huyền thoại!
+* **Chổi Lông Gà & Cờ Việt Nam.**
+
+### 🌾 Agriculture & Crafting Blocks / Nông nghiệp & Khối chế tác
+* **Cây trồng mới (New Crops):** Lúa nước (Wet Rice), Cây Cà Phê (Coffee), Cây Tiêu (Pepper), Cây Ớt (Chili), Hành lá, Hành tím, Hẹ, Tỏi.
+* **Công cụ chế biến (Processing Blocks):** Cối giã gạo (Rice Mortar), Cối xay (Grindstone Mill), Sân phơi (Drying Yard).
+
+### 👨‍🍳 Villagers / Dân làng mới
+* **Đầu Bếp Việt (Vietnamese Chef):** Nghề nghiệp mới cho dân làng, trao đổi nguyên liệu và các món ăn đặc sản Việt Nam.
+
+---
+
+## 📥 Installation / Cách cài đặt
+
+1. Install **Fabric Loader** for your Minecraft version.
+2. Download and install **Fabric API**.
+3. Download **Vietnamese Cultures** from [Modrinth](https://modrinth.com) or the [Releases](../../releases) page.
+4. Place the `.jar` file into your `.minecraft/mods` folder and launch the game!
+
+---
+
+## 🛠️ Building from Source / Tự biên dịch mã nguồn
+
+```bash
+git clone https://github.com
+cd Vietnamese-Cultures
+./gradlew build
+```
+The compiled `.jar` file will be located in `build/libs/`.
+
+---
+
+## 📜 License / Giấy phép
+
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
