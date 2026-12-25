@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "trang_thai=0": {
+      "model": "vietnamese-cultures:block/san_phoi_0"
+    },
+    "trang_thai=1": {
+      "model": "vietnamese-cultures:block/san_phoi_1"
+    },
+    "trang_thai=2": {
+      "model": "vietnamese-cultures:block/san_phoi_2"
+    }
+  }
+}

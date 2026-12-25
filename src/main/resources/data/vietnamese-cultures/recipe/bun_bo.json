@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "vietnamese-cultures:soi_bun",
+    "minecraft:cooked_beef",
+    "vietnamese-cultures:la_hanh",
+    "vietnamese-cultures:qua_ot",
+    "vietnamese-cultures:cu_toi"
+  ],
+  "result": {
+    "id": "vietnamese-cultures:bun_bo",
+    "count": 1
+  }
+}

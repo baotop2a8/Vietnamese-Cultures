@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "vietnamese_ao_dai_trang",
+  "pattern": [
+    "W W",
+    "WWW",
+    "WWW"
+  ],
+  "key": {
+    "W": "minecraft:white_wool"
+  },
+  "result": {
+    "id": "vietnamese-cultures:ao_dai_trang",
+    "count": 1
+  }
+}

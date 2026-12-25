@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "vietnamese-cultures:gao"
+  ],
+  "result": {
+    "id": "vietnamese-cultures:to_gao",
+    "count": 1
+  }
+}

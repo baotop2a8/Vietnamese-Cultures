@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " FF",
+    " SF",
+    "B  "
+  ],
+  "key": {
+    "F": "minecraft:feather",
+    "S": "minecraft:string",
+    "B": "minecraft:bamboo"
+  },
+  "result": {
+    "id": "vietnamese-cultures:choi_long_ga",
+    "count": 1
+  }
+}

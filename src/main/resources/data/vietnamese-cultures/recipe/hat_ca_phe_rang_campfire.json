@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": "vietnamese-cultures:qua_ca_phe",
+  "result": {
+    "id": "vietnamese-cultures:hat_ca_phe_rang"
+  },
+  "experience": 0.35,
+  "cookingtime": 400
+}

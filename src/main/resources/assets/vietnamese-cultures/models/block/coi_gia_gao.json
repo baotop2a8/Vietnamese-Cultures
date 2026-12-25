@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "vietnamese-cultures:block/coi_gia_gao_top",
+    "bottom": "minecraft:block/oak_planks",
+    "side": "vietnamese-cultures:block/coi_gia_gao_side"
+  }
+}

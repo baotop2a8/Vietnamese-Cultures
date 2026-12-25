@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "vietnamese_black_iced_coffee",
+  "ingredients": [
+    "vietnamese-cultures:bot_ca_phe",
+    "minecraft:potion",
+    "minecraft:ice"
+  ],
+  "result": {
+    "id": "vietnamese-cultures:ca_phe_den_da",
+    "count": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "parent": "vietnamese-cultures:root",
+  "display": {
+    "icon": {
+      "id": "vietnamese-cultures:banh_mi_thit_heo"
+    },
+    "title": {
+      "translate": "advancement.vietnamese-cultures.o_banh_mi_viet_nam.title"
+    },
+    "description": {
+      "translate": "advancement.vietnamese-cultures.o_banh_mi_viet_nam.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "vietnamese-cultures:banh_mi_thit_heo",
+              "vietnamese-cultures:banh_mi_thit_bo",
+              "vietnamese-cultures:banh_mi_thit_ga"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

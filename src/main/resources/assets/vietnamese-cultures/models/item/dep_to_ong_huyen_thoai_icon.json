@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "vietnamese-cultures:item/dep_to_ong_huyen_thoai_icon"
+  }
+}

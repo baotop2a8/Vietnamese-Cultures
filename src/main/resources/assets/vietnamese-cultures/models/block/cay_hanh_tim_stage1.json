@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "vietnamese-cultures:block/cay_hanh_tim_stage1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "vietnamese_ao_dai_xanh_nuoc_bien_nhat",
+  "ingredients": [
+    "#vietnamese-cultures:ao_dai",
+    "minecraft:light_blue_dye"
+  ],
+  "result": {
+    "id": "vietnamese-cultures:ao_dai_xanh_nuoc_bien_nhat",
+    "count": 1
+  }
+}

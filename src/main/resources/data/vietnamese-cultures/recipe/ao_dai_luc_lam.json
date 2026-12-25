@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "vietnamese_ao_dai_luc_lam",
+  "ingredients": [
+    "#vietnamese-cultures:ao_dai",
+    "minecraft:cyan_dye"
+  ],
+  "result": {
+    "id": "vietnamese-cultures:ao_dai_luc_lam",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "vietnamese_ao_dai_luc_lam",
+  "pattern": [
+    "W W",
+    "WWW",
+    "WWW"
+  ],
+  "key": {
+    "W": "minecraft:cyan_wool"
+  },
+  "result": {
+    "id": "vietnamese-cultures:ao_dai_luc_lam",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "vietnamese_ao_dai_xanh_nuoc_bien_nhat",
+  "pattern": [
+    "W W",
+    "WWW",
+    "WWW"
+  ],
+  "key": {
+    "W": "minecraft:light_blue_wool"
+  },
+  "result": {
+    "id": "vietnamese-cultures:ao_dai_xanh_nuoc_bien_nhat",
+    "count": 1
+  }
+}

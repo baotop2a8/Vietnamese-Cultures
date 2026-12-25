@@ -1,0 +1,32 @@
+{
+  "parent": "vietnamese-cultures:hat_ngoc_troi",
+  "display": {
+    "icon": {
+      "id": "vietnamese-cultures:to_com"
+    },
+    "title": {
+      "translate": "advancement.vietnamese-cultures.to_com_nong_hoi.title"
+    },
+    "description": {
+      "translate": "advancement.vietnamese-cultures.to_com_nong_hoi.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "vietnamese-cultures:to_com"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

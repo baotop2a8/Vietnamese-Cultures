@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "vietnamese_hot_coffee",
+  "ingredients": [
+    "vietnamese-cultures:bot_ca_phe",
+    "minecraft:milk_bucket"
+  ],
+  "result": {
+    "id": "vietnamese-cultures:ca_phe_sua_nong",
+    "count": 1
+  }
+}

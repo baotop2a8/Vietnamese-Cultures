@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "vietnamese-cultures:qua_ot"
+  ],
+  "result": {
+    "id": "vietnamese-cultures:hat_ot",
+    "count": 2
+  }
+}

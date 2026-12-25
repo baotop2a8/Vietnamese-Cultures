@@ -1,0 +1,95 @@
+{
+  "parent": "vietnamese-cultures:root",
+  "display": {
+    "icon": {
+      "id": "vietnamese-cultures:qua_ot"
+    },
+    "title": {
+      "translate": "advancement.vietnamese-cultures.bac_thay_gia_vi.title"
+    },
+    "description": {
+      "translate": "advancement.vietnamese-cultures.bac_thay_gia_vi.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_ot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "vietnamese-cultures:qua_ot"
+            ]
+          }
+        ]
+      }
+    },
+    "has_toi": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "vietnamese-cultures:cu_toi"
+            ]
+          }
+        ]
+      }
+    },
+    "has_hanh_la": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "vietnamese-cultures:la_hanh"
+            ]
+          }
+        ]
+      }
+    },
+    "has_hanh_tim": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "vietnamese-cultures:cu_hanh_tim"
+            ]
+          }
+        ]
+      }
+    },
+    "has_he": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "vietnamese-cultures:la_he"
+            ]
+          }
+        ]
+      }
+    },
+    "has_tieu": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "vietnamese-cultures:bot_tieu"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 100
+  }
+}

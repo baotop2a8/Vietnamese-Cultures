@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "vietnamese_ao_dai_nau",
+  "ingredients": [
+    "#vietnamese-cultures:ao_dai",
+    "minecraft:brown_dye"
+  ],
+  "result": {
+    "id": "vietnamese-cultures:ao_dai_nau",
+    "count": 1
+  }
+}

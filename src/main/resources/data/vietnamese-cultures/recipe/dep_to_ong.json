@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WW",
+    "WH",
+    "WW"
+  ],
+  "key": {
+    "W": "minecraft:yellow_wool",
+    "H": "minecraft:honeycomb"
+  },
+  "result": {
+    "id": "vietnamese-cultures:dep_to_ong",
+    "count": 1
+  }
+}

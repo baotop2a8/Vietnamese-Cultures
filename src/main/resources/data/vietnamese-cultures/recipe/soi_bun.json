@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BB"
+  ],
+  "key": {
+    "B": "vietnamese-cultures:bot_gao"
+  },
+  "result": {
+    "id": "vietnamese-cultures:soi_bun",
+    "count": 1
+  }
+}

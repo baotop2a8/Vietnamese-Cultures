@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "vietnamese_ao_dai_cam",
+  "pattern": [
+    "W W",
+    "WWW",
+    "WWW"
+  ],
+  "key": {
+    "W": "minecraft:orange_wool"
+  },
+  "result": {
+    "id": "vietnamese-cultures:ao_dai_cam",
+    "count": 1
+  }
+}

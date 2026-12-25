@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "vietnamese_ao_dai_do_tuoi",
+  "ingredients": [
+    "#vietnamese-cultures:ao_dai",
+    "minecraft:magenta_dye"
+  ],
+  "result": {
+    "id": "vietnamese-cultures:ao_dai_do_tuoi",
+    "count": 1
+  }
+}

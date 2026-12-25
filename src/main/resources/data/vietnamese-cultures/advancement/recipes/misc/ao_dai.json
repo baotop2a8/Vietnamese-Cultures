@@ -1,0 +1,56 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_wool": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:wool"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_wool"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "vietnamese-cultures:ao_dai_cam",
+      "vietnamese-cultures:ao_dai_cam_truc_tiep",
+      "vietnamese-cultures:ao_dai_den",
+      "vietnamese-cultures:ao_dai_den_truc_tiep",
+      "vietnamese-cultures:ao_dai_do",
+      "vietnamese-cultures:ao_dai_do_truc_tiep",
+      "vietnamese-cultures:ao_dai_do_tuoi",
+      "vietnamese-cultures:ao_dai_do_tuoi_truc_tiep",
+      "vietnamese-cultures:ao_dai_hong",
+      "vietnamese-cultures:ao_dai_hong_truc_tiep",
+      "vietnamese-cultures:ao_dai_luc_lam",
+      "vietnamese-cultures:ao_dai_luc_lam_truc_tiep",
+      "vietnamese-cultures:ao_dai_nau",
+      "vietnamese-cultures:ao_dai_nau_truc_tiep",
+      "vietnamese-cultures:ao_dai_tim",
+      "vietnamese-cultures:ao_dai_tim_truc_tiep",
+      "vietnamese-cultures:ao_dai_trang",
+      "vietnamese-cultures:ao_dai_trang_tay",
+      "vietnamese-cultures:ao_dai_vang",
+      "vietnamese-cultures:ao_dai_vang_truc_tiep",
+      "vietnamese-cultures:ao_dai_xam",
+      "vietnamese-cultures:ao_dai_xam_nhat",
+      "vietnamese-cultures:ao_dai_xam_nhat_truc_tiep",
+      "vietnamese-cultures:ao_dai_xam_truc_tiep",
+      "vietnamese-cultures:ao_dai_xanh_la",
+      "vietnamese-cultures:ao_dai_xanh_la_ma",
+      "vietnamese-cultures:ao_dai_xanh_la_ma_truc_tiep",
+      "vietnamese-cultures:ao_dai_xanh_la_truc_tiep",
+      "vietnamese-cultures:ao_dai_xanh_nuoc_bien",
+      "vietnamese-cultures:ao_dai_xanh_nuoc_bien_nhat",
+      "vietnamese-cultures:ao_dai_xanh_nuoc_bien_nhat_truc_tiep",
+      "vietnamese-cultures:ao_dai_xanh_nuoc_bien_truc_tiep"
+    ]
+  }
+}

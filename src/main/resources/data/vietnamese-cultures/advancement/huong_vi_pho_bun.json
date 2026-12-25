@@ -1,0 +1,37 @@
+{
+  "parent": "vietnamese-cultures:tinh_hoa_bot_gao",
+  "display": {
+    "icon": {
+      "id": "vietnamese-cultures:pho_bo"
+    },
+    "title": {
+      "translate": "advancement.vietnamese-cultures.huong_vi_pho_bun.title"
+    },
+    "description": {
+      "translate": "advancement.vietnamese-cultures.huong_vi_pho_bun.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "vietnamese-cultures:pho_bo",
+              "vietnamese-cultures:pho_ga",
+              "vietnamese-cultures:pho_heo",
+              "vietnamese-cultures:bun_bo",
+              "vietnamese-cultures:bun_ga",
+              "vietnamese-cultures:bun_thit_heo"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

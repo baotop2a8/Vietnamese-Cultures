@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "vietnamese_ao_dai_tim",
+  "pattern": [
+    "W W",
+    "WWW",
+    "WWW"
+  ],
+  "key": {
+    "W": "minecraft:purple_wool"
+  },
+  "result": {
+    "id": "vietnamese-cultures:ao_dai_tim",
+    "count": 1
+  }
+}

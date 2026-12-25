@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "vietnamese-cultures:to_com",
+    "minecraft:cooked_beef",
+    "vietnamese-cultures:la_hanh",
+    "vietnamese-cultures:cu_toi",
+    "vietnamese-cultures:bot_tieu"
+  ],
+  "result": {
+    "id": "vietnamese-cultures:com_thit_bo",
+    "count": 1
+  }
+}

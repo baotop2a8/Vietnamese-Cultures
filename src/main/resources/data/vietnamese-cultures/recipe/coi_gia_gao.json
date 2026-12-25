@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "W W",
+    "WSW",
+    "WWW"
+  ],
+  "key": {
+    "W": "#minecraft:planks",
+    "S": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "vietnamese-cultures:coi_gia_gao",
+    "count": 1
+  }
+}

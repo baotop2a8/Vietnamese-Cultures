@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+    "wool": "vietnamese-cultures:block/san_phoi_1"
+  }
+}

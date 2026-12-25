@@ -1,0 +1,32 @@
+{
+  "parent": "vietnamese-cultures:root",
+  "display": {
+    "icon": {
+      "id": "vietnamese-cultures:gao"
+    },
+    "title": {
+      "translate": "advancement.vietnamese-cultures.hat_ngoc_troi.title"
+    },
+    "description": {
+      "translate": "advancement.vietnamese-cultures.hat_ngoc_troi.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "vietnamese-cultures:gao"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

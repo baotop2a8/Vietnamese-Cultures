@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "vietnamese-cultures:item/bot_ca_phe"
+  }
+}

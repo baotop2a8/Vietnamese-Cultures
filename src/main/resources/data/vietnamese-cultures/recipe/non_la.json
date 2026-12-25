@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    "BWB",
+    "S S"
+  ],
+  "key": {
+    "B": "minecraft:bamboo",
+    "W": "minecraft:wheat",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "vietnamese-cultures:non_la",
+    "count": 1
+  }
+}

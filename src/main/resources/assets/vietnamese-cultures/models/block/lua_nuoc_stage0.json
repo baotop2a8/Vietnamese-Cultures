@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "vietnamese-cultures:block/lua_nuoc_stage0"
+  }
+}

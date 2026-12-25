@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": "vietnamese-cultures:to_gao",
+  "result": {
+    "id": "vietnamese-cultures:to_com"
+  },
+  "experience": 0.35,
+  "cookingtime": 300
+}

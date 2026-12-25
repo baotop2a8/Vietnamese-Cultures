@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "vietnamese-cultures:block/lua_nuoc_stage0"
+    },
+    "age=1": {
+      "model": "vietnamese-cultures:block/lua_nuoc_stage1"
+    },
+    "age=2": {
+      "model": "vietnamese-cultures:block/lua_nuoc_stage2"
+    },
+    "age=3": {
+      "model": "vietnamese-cultures:block/lua_nuoc_stage3"
+    },
+    "age=4": {
+      "model": "vietnamese-cultures:block/lua_nuoc_stage4"
+    },
+    "age=5": {
+      "model": "vietnamese-cultures:block/lua_nuoc_stage5"
+    },
+    "age=6": {
+      "model": "vietnamese-cultures:block/lua_nuoc_stage6"
+    },
+    "age=7": {
+      "model": "vietnamese-cultures:block/lua_nuoc_stage7"
+    }
+  }
+}

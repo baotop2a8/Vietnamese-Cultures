@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "B B",
+    "BBB"
+  ],
+  "key": {
+    "B": [
+      "minecraft:bamboo",
+      "minecraft:stick"
+    ]
+  },
+  "result": {
+    "id": "vietnamese-cultures:san_phoi",
+    "count": 1
+  }
+}
