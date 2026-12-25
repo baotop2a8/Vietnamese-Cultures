@@ -1,8 +1,8 @@
 # 🇻🇳 Vietnamese Cultures (Văn Hóa Việt Nam)
 
-[![Modrinth Downloads][![Modrinth Downloads](https://shields.io)](https://modrinth.com)
-[![Modrinth Game Versions][![Modrinth Game Versions](https://shields.io)](https://modrinth.com)
-[![License: MIT][![License: MIT](https://shields.io)](LICENSE)
+[![Modrinth Downloads](https://shields.io)](https://modrinth.com/mod/vietnamese-cultures)
+[![Modrinth Game Versions](https://shields.io)](https://modrinth.com/mod/vietnamese-cultures)
+[![License: MIT](https://shields.io)](LICENSE)
 
 **Vietnamese Cultures** is a Minecraft Fabric mod that brings traditional Vietnamese cuisine, agriculture, attire, and cultural items into your Minecraft world.
 
