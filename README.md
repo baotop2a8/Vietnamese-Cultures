@@ -1,14 +1,14 @@
 # 🇻🇳 Vietnamese Cultures (Văn Hóa Việt Nam)
 
 <p align="left">
-  <a href="https://modrinth.com">
-    <img src="https://shields.io" alt="Modrinth Downloads" />
+  <a href="https://modrinth.com/mod/vietnamese-cultures">
+    <img src="https://shields.io/modrinth/dt/vietnamese-cultures?style=for-the-badge&logo=modrinth&label=Downloads&color=1bd96a" alt="Modrinth Downloads" />
   </a>
-  <a href="https://modrinth.com">
-    <img src="https://shields.io" alt="Minecraft Versions" />
+  <a href="https://modrinth.com/mod/vietnamese-cultures">
+    <img src="https://shields.io/modrinth/game-versions/vietnamese-cultures?style=for-the-badge&logo=minecraft&label=Minecraft&color=blue" alt="Minecraft Versions" />
   </a>
   <a href="LICENSE">
-    <img src="https://shields.io" alt="License: MIT" />
+    <img src="https://shields.io/badge/MIT-yellow?style=for-the-badge&label=License" alt="License: MIT" />
   </a>
 </p>
 
